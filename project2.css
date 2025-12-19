@@ -1,0 +1,115 @@
+.sg {
+    background-color: cyan;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.god {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sushant {
+    height: 120px;
+    width: 700px;
+    background-color: brown;
+}
+
+.king {
+    display: flex;
+    gap: 10px;
+}
+
+.cse {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.aiml {
+    height: 290px;
+    width: 340px;
+    background-color: blueviolet;
+}
+
+.g10 {
+    height: 120px;
+    width: 340px;
+    background-color: blue;
+}
+
+.chitkara {
+    height: 420px;
+    width: 350px;
+    background-color: salmon;
+}
+
+.kings {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.gupta {
+    display: flex;
+    gap: 10px;
+}
+
+.godd {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.stuart {
+    height: 110px;
+    width: 350px;
+    background-color: deeppink;
+}
+
+.little {
+    height: 90px;
+    width: 350px;
+    background-color: crimson;
+}
+
+.marvel {
+    height: 110px;
+    width: 350px;
+    background-color: cadetblue;
+}
+
+.end {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.war {
+    height: 130px;
+    width: 350px;
+    background-color: bisque;
+}
+
+.pantheland {
+    height: 100px;
+    width: 350px;
+    background-color: darkolivegreen;
+}
+
+.namishsushantkabeta {
+    height: 80px;
+    width: 350px;
+    background-color: firebrick;
+}
+
+.namishbuj {
+    height: 200px;
+    width: 710px;
+    background-color: darkgoldenrod;
+}
